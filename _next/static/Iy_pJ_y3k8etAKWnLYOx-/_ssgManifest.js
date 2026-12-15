@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fbiblia\u002F[livro]","\u002Fdevocionais\u002F[slug]","\u002Foracoes\u002F[slug]","\u002Ftemas\u002F[tema]","\u002Ftemas\u002F[tema]\u002F[licao]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
